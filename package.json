@@ -1,7 +1,16 @@
 {
-  "name": "bigscreen-vp",
-  "version": "0.0.0",
+  "name": "vue-big-screen-vp",
+  "version": "1.0.1",
   "private": true,
+  "keywords": [
+    "bigscreen",
+    "echarts"
+  ],
+  "author": {
+    "name": "a169kai",
+    "email": "490237797@qq.com",
+    "url": "https://github.com/Zhoukaiqiang"
+  },
   "type": "module",
   "scripts": {
     "dev": "vp dev",
@@ -27,6 +36,8 @@
     "@vue/tsconfig": "^0.9.1",
     "jsdom": "^31.0.1",
     "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.82.0",
+    "sass-embedded": "^1.109.0",
     "typescript": "~6.0.0",
     "vite": "catalog:",
     "vite-plugin-vue-devtools": "^8.2.1",
@@ -38,6 +49,11 @@
     "packageManager": {
       "name": "pnpm",
       "version": "12.29.0",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "24.24.0",
       "onFail": "download"
     }
   },
